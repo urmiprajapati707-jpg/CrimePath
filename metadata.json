@@ -1,0 +1,8 @@
+
+{
+  "name": "Crime Record Management System",
+  "description": "A professional dashboard for visualizing and managing crime data with KPIs, trends, and geographic distribution analysis.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
